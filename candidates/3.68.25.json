@@ -1,0 +1,10 @@
+{
+  "Version": "3.68.25",
+  "Channel": "stable",
+  "PackageUrl": "https://raw.githubusercontent.com/asher-netizen/RhinoCncPlugin-Releases/main/packages/3.68.25/CncPlugin-3.68.25-win-x64.zip",
+  "Sha256": "0e0e4bcc9b967a1cfc270703cd0f55f307a51ff132752e9651b7982c97bbb98a",
+  "Commit": "4db01b822feb780ecd1048e9474afe473782840d",
+  "PublishedUtc": "2026-12-03T22:51:28.4098750Z",
+  "PublishedChicago": "December 3, 2026 4:51 PM America/Chicago",
+  "Qualification": "Host-free software and package checks. Native Rhino panel/restart qualification remains pending; no physical machining test claimed."
+}
