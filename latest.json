@@ -1,10 +1,10 @@
 {
-  "Version": "3.68.46",
+  "Version": "3.68.47",
   "Channel": "stable",
-  "PackageUrl": "https://raw.githubusercontent.com/asher-netizen/RhinoCncPlugin-Releases/main/packages/3.68.46/CncPlugin-3.68.46-win-x64.zip",
-  "Sha256": "2fd3ea8f7f6e4d1da703f9770f24e772e9a45253f750dba89b17917831a7dfda",
-  "Commit": "5a79feafc08b2ae6fe1693f89e19481afb228563",
-  "PublishedUtc": "2026-12-15T15:49:19.2560899Z",
-  "PublishedChicago": "December 15, 2026 9:49 AM America/Chicago",
+  "PackageUrl": "https://raw.githubusercontent.com/asher-netizen/RhinoCncPlugin-Releases/main/packages/3.68.47/CncPlugin-3.68.47-win-x64.zip",
+  "Sha256": "dd29f529c24c2bb2fbb6af9ead5441a5912593e699189a635d21e6d1e21b3353",
+  "Commit": "5b6b20d8f089e1195eaed9e2346c57f92ca16c07",
+  "PublishedUtc": "2026-12-15T16:22:09.6571874Z",
+  "PublishedChicago": "December 15, 2026 10:22 AM America/Chicago",
   "Qualification": "Host-free software and package checks. Native Rhino panel/restart qualification remains pending; no physical machining test claimed."
 }
